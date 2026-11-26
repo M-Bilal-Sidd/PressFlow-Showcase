@@ -2,6 +2,8 @@
 
 **PressFlow V2 · Designed & developed by MBS**
 
+## Private application
+
 ```mermaid
 flowchart TD
   UI["Responsive browser UI"] --> Rules["Shared financial and document validation"]
@@ -34,9 +36,20 @@ Local mode is a separate encrypted browser vault, not an offline cloud queue.
 Cloud mode requires connectivity and does not silently switch storage modes.
 The save/load status is not an automatic real-time synchronization subscription.
 
-## Showcase boundary
+## Public showcase deployment
 
-Screenshots and video use local in-memory demo records, not a real cloud session.
-Cloud architecture is described here, not simulated as a successful live cloud save.
-This repository contains presentation assets only, with no deployable backend,
-credentials or infrastructure configuration. Production acceptance remains separate.
+[Cloudflare Pages](https://pressflow-showcase.pages.dev/) serves three static routes:
+the product landing page at `/`, the interactive demo at `/demo/`, and the
+in-browser launch film at `/showcase/`. The player and its media are served from
+the same origin. The public site uses no backend functions or database.
+
+The demo reuses the business rules and A4 document rendering with fictional
+records. It requires no sign-in and keeps edits in the current tab's memory;
+reset and reload restore the sample book. The static bundle excludes the
+private authentication and storage adapters, and its Content Security Policy
+blocks browser API connections. It has no access to the private business API
+or production database.
+
+Screenshots and video were captured with fictional records. This repository
+contains presentation assets only, with no deployable backend, credentials or
+private deployment configuration. Production acceptance remains separate.

@@ -12,9 +12,12 @@
 ![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/Neon-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-Functions-00C7B7?logo=netlify&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-F38020?logo=cloudflare&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-V2_Showcase-128071)
 
-**[🕹️ Try Interactive Demo](https://pressflow-showcase.pages.dev/) · [🎬 Watch Launch Film](https://pressflow-showcase.pages.dev/showcase/)** · [📄 Sample Invoice](media/sample-invoice.pdf) · [🏗️ Architecture](ARCHITECTURE.md)
+**[🌐 Visit Website](https://pressflow-showcase.pages.dev/) · [🕹️ Try Interactive Demo](https://pressflow-showcase.pages.dev/demo/) · [🎬 Watch Launch Film](https://pressflow-showcase.pages.dev/showcase/)**
+
+[📄 Sample Invoice](media/sample-invoice.pdf) · [🏗️ Architecture](ARCHITECTURE.md)
 
 </div>
 
@@ -33,7 +36,7 @@ and professional A4 output**, on desktop and mobile.
 
 ## 🕹️ Interactive Live Demo
 
-[🕹️ Try Interactive Demo](https://pressflow-showcase.pages.dev/) lets you start from a fictional quotation or open a sample order with a
+[🕹️ Try Interactive Demo](https://pressflow-showcase.pages.dev/demo/) lets you start from a fictional quotation or open a sample order with a
 partial delivery, invoice and payment already recorded. Try the workflow and A4
 printing without signing in. Changes stay in your tab until you reload or choose
 **Reset Demo Data**. The demo runs separately from the private cloud book.
@@ -42,7 +45,7 @@ printing without signing in. Changes stay in your tab until you reload or choose
 
 [![Watch PressFlow in action](media/showcase-preview.png)](https://pressflow-showcase.pages.dev/showcase/)
 
-**[▶ Watch the 46-second Launch Film](https://pressflow-showcase.pages.dev/showcase/)** · [Download MP4](https://raw.githubusercontent.com/M-Bilal-Sidd/PressFlow-Showcase/main/media/pressflow-v2-showcase.mp4)
+**[▶ Watch the 46-second Launch Film in your browser](https://pressflow-showcase.pages.dev/showcase/)**
 
 1080p · original instrumental soundtrack · actual demo interface · fictional records
 
@@ -78,8 +81,9 @@ not silently rewrite the financial snapshot of an already-issued invoice.
 | Layer | Technologies |
 | --- | --- |
 | Frontend | JavaScript, HTML5, CSS3, responsive layouts |
-| Backend | Node.js, same-origin Netlify Functions |
-| Cloud database | Neon PostgreSQL, restricted application role |
+| Public showcase | Cloudflare Pages, static landing page, demo and film player |
+| Private cloud backend | Node.js, same-origin Netlify Functions |
+| Private cloud database | Neon PostgreSQL, restricted application role |
 | Authentication | Password hashing, server sessions, server-side authorization |
 | Data integrity | Shared validators, decimal helpers, revision checks, request receipts |
 | Separate local mode | Encrypted browser-local vault |
@@ -119,10 +123,15 @@ Explore the [architecture and engineering decisions](ARCHITECTURE.md).
 
 ## 📌 Project Scope
 
-This repository is a **public product case study and media showcase**. The private
-application source and deployment configuration are not distributed here.
-All displayed business records are fictional. The showcase is not a production-release
-certification; device, print and recovery acceptance remain separate.
+This repository is a **public product case study and media showcase**. The live
+Cloudflare Pages site hosts the landing page, interactive demo and film player as
+static assets. The demo needs no sign-in and uses fictional records only. Edits
+stay in the current tab until reset or reload. The demo cannot access the
+production database or private business API.
+
+The private application source and deployment configuration are not distributed
+here. The showcase is not a production-release certification; device, print and
+recovery acceptance remain separate.
 
 Cloud mode requires internet. Its status label reports the last confirmed save/load;
 automatic live refresh is not claimed.
