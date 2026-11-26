@@ -14,7 +14,7 @@
 ![Netlify](https://img.shields.io/badge/Netlify-Functions-00C7B7?logo=netlify&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-V2_Showcase-128071)
 
-[🎬 Watch the Showcase](media/pressflow-v2-showcase.mp4) · [📄 Sample Invoice](media/sample-invoice.pdf) · [🏗️ Architecture](ARCHITECTURE.md)
+**[🕹️ Try Interactive Demo](https://pressflow-showcase.pages.dev/) · [🎬 Watch Launch Film](https://pressflow-showcase.pages.dev/showcase/)** · [📄 Sample Invoice](media/sample-invoice.pdf) · [🏗️ Architecture](ARCHITECTURE.md)
 
 </div>
 
@@ -31,11 +31,18 @@ invoices and payment records—without losing the history behind each document.
 The focus is practical: **clear next actions, accurate quantities, traceable payments
 and professional A4 output**, on desktop and mobile.
 
+## 🕹️ Interactive Live Demo
+
+[🕹️ Try Interactive Demo](https://pressflow-showcase.pages.dev/) lets you start from a fictional quotation or open a sample order with a
+partial delivery, invoice and payment already recorded. Try the workflow and A4
+printing without signing in. Changes stay in your tab until you reload or choose
+**Reset Demo Data**. The demo runs separately from the private cloud book.
+
 ## 🎬 Product Showcase
 
-[![Watch PressFlow in action](media/showcase-preview.png)](https://raw.githubusercontent.com/M-Bilal-Sidd/PressFlow-Showcase/main/media/pressflow-v2-showcase.mp4)
+[![Watch PressFlow in action](media/showcase-preview.png)](https://pressflow-showcase.pages.dev/showcase/)
 
-**[▶ Watch / download the 46-second video](https://raw.githubusercontent.com/M-Bilal-Sidd/PressFlow-Showcase/main/media/pressflow-v2-showcase.mp4)**
+**[▶ Watch the 46-second Launch Film](https://pressflow-showcase.pages.dev/showcase/)** · [Download MP4](https://raw.githubusercontent.com/M-Bilal-Sidd/PressFlow-Showcase/main/media/pressflow-v2-showcase.mp4)
 
 1080p · original instrumental soundtrack · actual demo interface · fictional records
 
